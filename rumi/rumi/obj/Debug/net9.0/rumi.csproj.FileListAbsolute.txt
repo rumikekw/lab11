@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\rumi\rumi\bin\Debug\net9.0\rumi.exe
+C:\Users\Student\source\repos\rumi\rumi\bin\Debug\net9.0\rumi.deps.json
+C:\Users\Student\source\repos\rumi\rumi\bin\Debug\net9.0\rumi.runtimeconfig.json
+C:\Users\Student\source\repos\rumi\rumi\bin\Debug\net9.0\rumi.dll
+C:\Users\Student\source\repos\rumi\rumi\bin\Debug\net9.0\rumi.pdb
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.AssemblyInfo.cs
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.dll
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\refint\rumi.dll
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.pdb
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\rumi.genruntimeconfig.cache
+C:\Users\Student\source\repos\rumi\rumi\obj\Debug\net9.0\ref\rumi.dll
